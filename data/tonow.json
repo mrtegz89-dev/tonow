@@ -181,7 +181,7 @@
                       }
                   ],
     "southeast":  {
-                      "checkedAt":  "Mon 28 Dec 2026 19:39 UK",
+                      "checkedAt":  "Tue 29 Dec 2026 02:43 UK",
                       "areas":  {
                                     "surrey":  [
 
@@ -320,7 +320,7 @@
                                                                 "detail":  "A23 Brixton Hill (All directions) at the junction of A205 Christchurch Road - There are restrictions in place for junction improvement works. Delays are possible.",
                                                                 "severity":  "low",
                                                                 "start":  "Fri 20 Nov",
-                                                                "end":  "Mon 28 Dec",
+                                                                "end":  "Fri 15 Jan",
                                                                 "source":  "TfL",
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
@@ -349,18 +349,6 @@
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
                                                             {
-                                                                "type":  "closure",
-                                                                "road":  "A3031 Albert Bridge Road",
-                                                                "location":  "A3031 ALBERT BRIDGE ROAD (SW11 ,SW3 ) (Kensington \u0026 Chelsea,Wandsworth)",
-                                                                "region":  "South West London",
-                                                                "detail":  "A3031 Albert Bridge Road (Both directions) at the junction of A3212 Chelsea Embankment - The bridge is closed to facilitate local borough works. Use an alternative route. Traffic is flowing well.",
-                                                                "severity":  "low",
-                                                                "start":  "Wed 23 Sep",
-                                                                "end":  "Sun 28 Feb",
-                                                                "source":  "TfL",
-                                                                "url":  "https://tfl.gov.uk/traffic/status"
-                                                            },
-                                                            {
                                                                 "type":  "planned",
                                                                 "road":  "A219 Wood Lane",
                                                                 "location":  "A219 WOOD LANE (W12 ) (Hammersmith \u0026 Fulham)",
@@ -373,14 +361,14 @@
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
                                                             {
-                                                                "type":  "planned",
-                                                                "road":  "Rugby Road",
-                                                                "location":  "RUGBY ROAD (TW1 ,TW2 ) (Richmond upon Thames)",
+                                                                "type":  "closure",
+                                                                "road":  "A3031 Albert Bridge Road",
+                                                                "location":  "A3031 ALBERT BRIDGE ROAD (SW11 ,SW3 ) (Kensington \u0026 Chelsea,Wandsworth)",
                                                                 "region":  "South West London",
-                                                                "detail":  "Big Game 18 (Harlequins vs. Northampton) - Twickenham Stadium - Rugby Road (All approaches) at the junction of B361 Whitton Road - Harlequins vs. Northampton. 17:00 Kick off. Use an alternative route. Traffic is flowing well.",
+                                                                "detail":  "A3031 Albert Bridge Road (Both directions) at the junction of A3212 Chelsea Embankment - The bridge is closed to facilitate local borough works. Use an alternative route. Traffic is flowing well on diversion.",
                                                                 "severity":  "low",
-                                                                "start":  "Mon 28 Dec",
-                                                                "end":  "Mon 28 Dec",
+                                                                "start":  "Wed 23 Sep",
+                                                                "end":  "Sun 28 Feb",
                                                                 "source":  "TfL",
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
@@ -429,6 +417,18 @@
                                                                 "severity":  "low",
                                                                 "start":  "Wed 11 Feb",
                                                                 "end":  "Thu 15 Apr",
+                                                                "source":  "TfL",
+                                                                "url":  "https://tfl.gov.uk/traffic/status"
+                                                            },
+                                                            {
+                                                                "type":  "planned",
+                                                                "road":  "A3036 Albert Embankment",
+                                                                "location":  "A3036 ALBERT EMBANKMENT (SE1 ,SE11 ) (Lambeth)",
+                                                                "region":  "South West London",
+                                                                "detail":  "New Years Eve 2026 - Works - A3036 Albert Embankment (All directions) at the junction of A3036 Lambeth Palace Road - New Years Eve works Use an alternative route.   Traffic is flowing well on diversion",
+                                                                "severity":  "low",
+                                                                "start":  "Mon 28 Dec",
+                                                                "end":  "Tue 29 Dec",
                                                                 "source":  "TfL",
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
@@ -484,7 +484,7 @@
                                 }
                   },
     "northlondon":  {
-                        "checkedAt":  "Mon 28 Dec 2026 19:39 UK",
+                        "checkedAt":  "Tue 29 Dec 2026 02:43 UK",
                         "areas":  {
                                       "northlondon":  [
                                                           {
@@ -540,6 +540,30 @@
                                                               "road":  "A41 Finchley Road",
                                                               "location":  "A41 FINCHLEY ROAD (NW3 ,NW6 ,NW8 ) (Camden,Westminster)",
                                                               "region":  "North London",
+                                                              "detail":  "A41 Finchley Road (Both directions) between B509 Adelaide Road, B509 Hilgrove Road and B525 Avenue Road - Lane restrictions in place due to Network Rail works. Delays are possible.",
+                                                              "severity":  "low",
+                                                              "start":  "Mon 7 Dec",
+                                                              "end":  "Sun 21 Feb",
+                                                              "source":  "TfL",
+                                                              "url":  "https://tfl.gov.uk/traffic/status"
+                                                          },
+                                                          {
+                                                              "type":  "planned",
+                                                              "road":  "A41 Finchley Road",
+                                                              "location":  "A41 FINCHLEY ROAD (NW11 ,NW2 ,NW3 ) (Barnet,Camden)",
+                                                              "region":  "North London",
+                                                              "detail":  "A41 Finchley Road (All directions) at the junction of A41 Hendon Way - Various lane closures on Finchley Road and Hendon Way owing to traffic light modernisation work. Approach with caution, there are no reported delays.",
+                                                              "severity":  "low",
+                                                              "start":  "Mon 28 Dec",
+                                                              "end":  "Tue 29 Dec",
+                                                              "source":  "TfL",
+                                                              "url":  "https://tfl.gov.uk/traffic/status"
+                                                          },
+                                                          {
+                                                              "type":  "planned",
+                                                              "road":  "A41 Finchley Road",
+                                                              "location":  "A41 FINCHLEY ROAD (NW3 ,NW6 ,NW8 ) (Camden,Westminster)",
+                                                              "region":  "North London",
                                                               "detail":  "A41 Finchley Road (Northbound) at the junction of B509 Hilgrove Road - Lane restrictions on Finchley Road to facilitate HS2 gas main replacement works. Delays are possible.",
                                                               "severity":  "low",
                                                               "start":  "Fri 16 Oct",
@@ -549,13 +573,13 @@
                                                           },
                                                           {
                                                               "type":  "planned",
-                                                              "road":  "A41 Finchley Road",
-                                                              "location":  "A41 FINCHLEY ROAD (NW3 ,NW6 ,NW8 ) (Camden,Westminster)",
+                                                              "road":  "A1010 Fore Street",
+                                                              "location":  "A1010 FORE STREET (N17 ,N18 ) (Enfield)",
                                                               "region":  "North London",
-                                                              "detail":  "A41 Finchley Road (Both directions) between B509 Adelaide Road, B509 Hilgrove Road and B525 Avenue Road - Lane restrictions in place due to Network Rail works. Delays are possible.",
+                                                              "detail":  "A1010 Fore Street (Southbound) at the junction of Colyton Way - Lane restrictions are in place to facilitate borough works. Delays are possible.",
                                                               "severity":  "low",
-                                                              "start":  "Mon 7 Dec",
-                                                              "end":  "Sun 21 Feb",
+                                                              "start":  "Wed 11 Nov",
+                                                              "end":  "Tue 2 Feb",
                                                               "source":  "TfL",
                                                               "url":  "https://tfl.gov.uk/traffic/status"
                                                           },
@@ -572,14 +596,14 @@
                                                               "url":  "https://tfl.gov.uk/traffic/status"
                                                           },
                                                           {
-                                                              "type":  "planned",
-                                                              "road":  "A1010 Fore Street",
-                                                              "location":  "A1010 FORE STREET (N17 ,N18 ) (Enfield)",
+                                                              "type":  "accident",
+                                                              "road":  "B509 Adelaide Road",
+                                                              "location":  "B509 ADELAIDE ROAD (NW1 ,NW3 ) (Camden)",
                                                               "region":  "North London",
-                                                              "detail":  "A1010 Fore Street (Southbound) at the junction of Colyton Way - Lane restrictions are in place to facilitate borough works. Delays are possible.",
+                                                              "detail":  "B509 Adelaide Road (Both directions) at the junction of Eton College Road - The road is closed due to a collision. Use an alternative route. There are no reported delays on diversion.",
                                                               "severity":  "low",
-                                                              "start":  "Wed 11 Nov",
-                                                              "end":  "Tue 2 Feb",
+                                                              "start":  "Tue 29 Dec",
+                                                              "end":  "Tue 29 Dec",
                                                               "source":  "TfL",
                                                               "url":  "https://tfl.gov.uk/traffic/status"
                                                           }
@@ -624,5 +648,5 @@
                                                           ]
                                   }
                     },
-    "londonUpdatedAt":  "2026-12-28T19:39:01Z"
+    "londonUpdatedAt":  "2026-12-29T02:43:01Z"
 }
