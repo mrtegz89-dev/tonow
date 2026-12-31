@@ -181,7 +181,7 @@
                       }
                   ],
     "southeast":  {
-                      "checkedAt":  "Thu 31 Dec 2026 07:35 UK",
+                      "checkedAt":  "Thu 31 Dec 2026 15:54 UK",
                       "areas":  {
                                     "surrey":  [
 
@@ -190,6 +190,18 @@
 
                                                   ],
                                     "eastlondon":  [
+                                                       {
+                                                           "type":  "accident",
+                                                           "road":  "A2213 Kidbrooke Park Road",
+                                                           "location":  "A2213 KIDBROOKE PARK ROAD (SE12 ,SE3 ,SE9 ) (Greenwich)",
+                                                           "region":  "East London",
+                                                           "detail":  "A2213 Kidbrooke Park Road (Northbound) at the junction of Weigall Road - Northbound carriageway partially blocked due to a collision. Caution on approach. Traffic is slow moving on approach in both directions. Expect delays.",
+                                                           "severity":  "medium",
+                                                           "start":  "Thu 31 Dec",
+                                                           "end":  "Thu 31 Dec",
+                                                           "source":  "TfL",
+                                                           "url":  "https://tfl.gov.uk/traffic/status"
+                                                       },
                                                        {
                                                            "type":  "planned",
                                                            "road":  "A2204 Ferry Approach",
@@ -216,6 +228,18 @@
                                                        },
                                                        {
                                                            "type":  "planned",
+                                                           "road":  "A11 Mile End Road",
+                                                           "location":  "A11 MILE END ROAD (E1 ,E3 ) (Tower Hamlets)",
+                                                           "region":  "East London",
+                                                           "detail":  "A11 Mile End Road (Both directions) at the junction of A1205 Burdett Road - Various restrictions in place to facilitate Thames Water works. Additionally, Burdett Road is reduced to one lane in both directions. Delays are possible.",
+                                                           "severity":  "low",
+                                                           "start":  "Mon 9 Mar",
+                                                           "end":  "Tue 19 Jan",
+                                                           "source":  "TfL",
+                                                           "url":  "https://tfl.gov.uk/traffic/status"
+                                                       },
+                                                       {
+                                                           "type":  "planned",
                                                            "road":  "A223 Bexley High Street",
                                                            "location":  "A223 BEXLEY HIGH STREET (DA5 ) (Bexley)",
                                                            "region":  "East London",
@@ -228,13 +252,13 @@
                                                        },
                                                        {
                                                            "type":  "planned",
-                                                           "road":  "A11 Mile End Road",
-                                                           "location":  "A11 MILE END ROAD (E1 ,E3 ) (Tower Hamlets)",
+                                                           "road":  "A107 Lower Clapton Road",
+                                                           "location":  "A107 LOWER CLAPTON ROAD (E5 ,E8 ,E9 ) (Hackney)",
                                                            "region":  "East London",
-                                                           "detail":  "A11 Mile End Road (Both directions) at the junction of A1205 Burdett Road - Various restrictions in place to facilitate Thames Water works. Additionally, Burdett Road is reduced to one lane in both directions. Delays are possible.",
-                                                           "severity":  "low",
-                                                           "start":  "Mon 9 Mar",
-                                                           "end":  "Tue 19 Jan",
+                                                           "detail":  "A107 Lower Clapton Road (Both directions) at the junction of A102 Urswick Road - Three way temporary traffic signals in operation to facilitate emergency Cadent gas works. Traffic is slow moving on the approach with southbound queues to Rowhill Road and northbound queues to Ponsford Street.  Expe...",
+                                                           "severity":  "medium",
+                                                           "start":  "Wed 30 Dec",
+                                                           "end":  "Wed 6 Jan",
                                                            "source":  "TfL",
                                                            "url":  "https://tfl.gov.uk/traffic/status"
                                                        },
@@ -258,6 +282,18 @@
                                                            "detail":  "A20 Sidcup Road (Eastbound) at the junction of B263 Green Lane - Lane one closure to facilitate gas works. Traffic is flowing well.",
                                                            "severity":  "low",
                                                            "start":  "Wed 23 Dec",
+                                                           "end":  "Mon 4 Jan",
+                                                           "source":  "TfL",
+                                                           "url":  "https://tfl.gov.uk/traffic/status"
+                                                       },
+                                                       {
+                                                           "type":  "planned",
+                                                           "road":  "A205 Westhorne Avenue",
+                                                           "location":  "A205 WESTHORNE AVENUE (SE12 ,SE9 ) (Greenwich,Lewisham)",
+                                                           "region":  "East London",
+                                                           "detail":  "A205 Westhorne Avenue (Westbound) at the junction of A20 Sidcup Road - Lane closure to facilitate Thames Water works. Traffic is flowing well.",
+                                                           "severity":  "low",
+                                                           "start":  "Thu 31 Dec",
                                                            "end":  "Mon 4 Jan",
                                                            "source":  "TfL",
                                                            "url":  "https://tfl.gov.uk/traffic/status"
@@ -288,13 +324,13 @@
                                                        },
                                                        {
                                                            "type":  "planned",
-                                                           "road":  "A107 Lower Clapton Road",
-                                                           "location":  "A107 LOWER CLAPTON ROAD (E5 ,E8 ,E9 ) (Hackney)",
+                                                           "road":  "A206 Woolwich Church Street",
+                                                           "location":  "A206 WOOLWICH CHURCH STREET (SE18 ,SE7 ) (Greenwich)",
                                                            "region":  "East London",
-                                                           "detail":  "A107 Lower Clapton Road (Southbound) at the junction of A102 Urswick Road - Three way temporary traffic signals in operation to facilitate emergency Cadent gas works. Traffic is flowing well.",
+                                                           "detail":  "A206 Woolwich Church Street (Westbound) at the junction of Prospect Vale - A lane closure is in operation due to cycle scheme works. Delays are possible.",
                                                            "severity":  "low",
-                                                           "start":  "Wed 30 Dec",
-                                                           "end":  "Wed 6 Jan",
+                                                           "start":  "Fri 25 Dec",
+                                                           "end":  "Sun 28 Mar",
                                                            "source":  "TfL",
                                                            "url":  "https://tfl.gov.uk/traffic/status"
                                                        },
@@ -307,18 +343,6 @@
                                                            "severity":  "low",
                                                            "start":  "Mon 28 Dec",
                                                            "end":  "Sat 2 Jan",
-                                                           "source":  "TfL",
-                                                           "url":  "https://tfl.gov.uk/traffic/status"
-                                                       },
-                                                       {
-                                                           "type":  "planned",
-                                                           "road":  "A206 Woolwich Church Street",
-                                                           "location":  "A206 WOOLWICH CHURCH STREET (SE18 ,SE7 ) (Greenwich)",
-                                                           "region":  "East London",
-                                                           "detail":  "A206 Woolwich Church Street (Westbound) at the junction of Prospect Vale - A lane closure is in operation due to cycle scheme works. Delays are possible.",
-                                                           "severity":  "low",
-                                                           "start":  "Fri 25 Dec",
-                                                           "end":  "Sun 28 Mar",
                                                            "source":  "TfL",
                                                            "url":  "https://tfl.gov.uk/traffic/status"
                                                        }
@@ -385,18 +409,6 @@
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
                                                             {
-                                                                "type":  "planned",
-                                                                "road":  "A219 Wood Lane",
-                                                                "location":  "A219 WOOD LANE (W12 ) (Hammersmith \u0026 Fulham)",
-                                                                "region":  "South West London",
-                                                                "detail":  "A219 Wood Lane (All directions) at the junction of Ariel Way - Lane one (of two) is blocked by roadworks. Delays are possible.",
-                                                                "severity":  "low",
-                                                                "start":  "Sun 15 Nov",
-                                                                "end":  "Fri 30 Jul",
-                                                                "source":  "TfL",
-                                                                "url":  "https://tfl.gov.uk/traffic/status"
-                                                            },
-                                                            {
                                                                 "type":  "closure",
                                                                 "road":  "A217 Wandsworth Bridge Road",
                                                                 "location":  "A217 WANDSWORTH BRIDGE ROAD (SW6 ) (Hammersmith \u0026 Fulham)",
@@ -405,6 +417,18 @@
                                                                 "severity":  "low",
                                                                 "start":  "Tue 29 Dec",
                                                                 "end":  "Thu 31 Dec",
+                                                                "source":  "TfL",
+                                                                "url":  "https://tfl.gov.uk/traffic/status"
+                                                            },
+                                                            {
+                                                                "type":  "planned",
+                                                                "road":  "A219 Wood Lane",
+                                                                "location":  "A219 WOOD LANE (W12 ) (Hammersmith \u0026 Fulham)",
+                                                                "region":  "South West London",
+                                                                "detail":  "A219 Wood Lane (All directions) at the junction of Ariel Way - Lane one (of two) is blocked by roadworks. Delays are possible.",
+                                                                "severity":  "low",
+                                                                "start":  "Sun 15 Nov",
+                                                                "end":  "Fri 30 Jul",
                                                                 "source":  "TfL",
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
@@ -446,18 +470,6 @@
                                                             },
                                                             {
                                                                 "type":  "planned",
-                                                                "road":  "A24 Balham High Road",
-                                                                "location":  "A24 BALHAM HIGH ROAD (SW12 ,SW17 ) (Wandsworth)",
-                                                                "region":  "South West London",
-                                                                "detail":  "A24 Balham High Road (Southbound) between Marius Road and Ritherdon Road - Lane one (of two) and the cycle lane are blocked due to roadworks. Additionally, the footway is partially obstructed. Delays are possible.",
-                                                                "severity":  "low",
-                                                                "start":  "Mon 7 Dec",
-                                                                "end":  "Mon 25 Jan",
-                                                                "source":  "TfL",
-                                                                "url":  "https://tfl.gov.uk/traffic/status"
-                                                            },
-                                                            {
-                                                                "type":  "planned",
                                                                 "road":  "A297 St Helier Avenue",
                                                                 "location":  "A297 ST HELIER AVENUE (SM4 ) (Merton)",
                                                                 "region":  "South West London",
@@ -465,6 +477,18 @@
                                                                 "severity":  "low",
                                                                 "start":  "Mon 9 Nov",
                                                                 "end":  "Thu 11 Feb",
+                                                                "source":  "TfL",
+                                                                "url":  "https://tfl.gov.uk/traffic/status"
+                                                            },
+                                                            {
+                                                                "type":  "planned",
+                                                                "road":  "A24 Balham High Road",
+                                                                "location":  "A24 BALHAM HIGH ROAD (SW12 ,SW17 ) (Wandsworth)",
+                                                                "region":  "South West London",
+                                                                "detail":  "A24 Balham High Road (Southbound) between Marius Road and Ritherdon Road - Lane one (of two) and the cycle lane are blocked due to roadworks. Additionally, the footway is partially obstructed. Delays are possible.",
+                                                                "severity":  "low",
+                                                                "start":  "Mon 7 Dec",
+                                                                "end":  "Mon 25 Jan",
                                                                 "source":  "TfL",
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
@@ -506,13 +530,25 @@
                                                             },
                                                             {
                                                                 "type":  "planned",
-                                                                "road":  "A219 Wood Lane",
-                                                                "location":  "A219 WOOD LANE (W12 ) (Hammersmith \u0026 Fulham)",
+                                                                "road":  "A3217 Kings Road",
+                                                                "location":  "A3217 KINGS ROAD (SW10 ,SW3 ,SW6 ) (Hammersmith \u0026 Fulham,Kensington \u0026 Chelsea)",
                                                                 "region":  "South West London",
-                                                                "detail":  "A219 Wood Lane (Both directions) between A40 Westway and Du Cane Road - Various lane restrictions in place to facilitate TfL works. Delays are possible.",
+                                                                "detail":  "A3217 Kings Road (Westbound) at the junction of A3220 Gunter Grove - Three way temporary traffic signals in operation to facilitate emergency Cadent gas works. Traffic is flowing well.",
                                                                 "severity":  "low",
-                                                                "start":  "Mon 21 Sep",
-                                                                "end":  "Tue 25 May",
+                                                                "start":  "Thu 31 Dec",
+                                                                "end":  "Wed 6 Jan",
+                                                                "source":  "TfL",
+                                                                "url":  "https://tfl.gov.uk/traffic/status"
+                                                            },
+                                                            {
+                                                                "type":  "planned",
+                                                                "road":  "A219 Wimbledon Hill Road",
+                                                                "location":  "A219 WIMBLEDON HILL ROAD (SW19 ) (Merton)",
+                                                                "region":  "South West London",
+                                                                "detail":  "A219 Wimbledon Hill Road (Both directions) at the junction of Compton Road - Road closure to facilitate water connection works. Use an alternative route. There are no reported delays on diversion.",
+                                                                "severity":  "low",
+                                                                "start":  "Mon 28 Dec",
+                                                                "end":  "Wed 6 Jan",
                                                                 "source":  "TfL",
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
@@ -521,10 +557,10 @@
                                                                 "road":  "A219 Wood Lane",
                                                                 "location":  "A219 WOOD LANE (W12 ) (Hammersmith \u0026 Fulham)",
                                                                 "region":  "South West London",
-                                                                "detail":  "A219 Wood Lane (Northbound) at the junction of Macfarlane Road - Lane closure in place to facilitate cycleway works. Delays are possible.",
+                                                                "detail":  "A219 Wood Lane (Both directions) between A40 Westway and Du Cane Road - Various lane restrictions in place to facilitate TfL works. Delays are possible.",
                                                                 "severity":  "low",
-                                                                "start":  "Wed 5 Aug",
-                                                                "end":  "Fri 30 Jul",
+                                                                "start":  "Mon 21 Sep",
+                                                                "end":  "Tue 25 May",
                                                                 "source":  "TfL",
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             },
@@ -542,13 +578,13 @@
                                                             },
                                                             {
                                                                 "type":  "planned",
-                                                                "road":  "A219 Wimbledon Hill Road",
-                                                                "location":  "A219 WIMBLEDON HILL ROAD (SW19 ) (Merton)",
+                                                                "road":  "A219 Wood Lane",
+                                                                "location":  "A219 WOOD LANE (W12 ) (Hammersmith \u0026 Fulham)",
                                                                 "region":  "South West London",
-                                                                "detail":  "A219 Wimbledon Hill Road (Both directions) at the junction of Compton Road - Road closure to facilitate water connection works. Use an alternative route. There are no reported delays on diversion.",
+                                                                "detail":  "A219 Wood Lane (Northbound) at the junction of Macfarlane Road - Lane closure in place to facilitate cycleway works. Delays are possible.",
                                                                 "severity":  "low",
-                                                                "start":  "Mon 28 Dec",
-                                                                "end":  "Wed 6 Jan",
+                                                                "start":  "Wed 5 Aug",
+                                                                "end":  "Fri 30 Jul",
                                                                 "source":  "TfL",
                                                                 "url":  "https://tfl.gov.uk/traffic/status"
                                                             }
@@ -556,7 +592,7 @@
                                 }
                   },
     "northlondon":  {
-                        "checkedAt":  "Thu 31 Dec 2026 07:35 UK",
+                        "checkedAt":  "Thu 31 Dec 2026 15:54 UK",
                         "areas":  {
                                       "northlondon":  [
                                                           {
@@ -609,13 +645,13 @@
                                                           },
                                                           {
                                                               "type":  "planned",
-                                                              "road":  "A406 Angel Road",
-                                                              "location":  "A406 ANGEL ROAD (N18 ) (Enfield)",
+                                                              "road":  "A41 Finchley Road",
+                                                              "location":  "A41 FINCHLEY ROAD (NW3 ,NW6 ,NW8 ) (Camden,Westminster)",
                                                               "region":  "North London",
-                                                              "detail":  "A406 Angel Road (Eastbound) at the junction of Aberdeen Road - There are reports of an oil spill in the carriageway. Use caution on approach. Traffic is flowing well.",
+                                                              "detail":  "A41 Finchley Road (Both directions) between B509 Adelaide Road, B509 Hilgrove Road and B525 Avenue Road - Lane restrictions in place due to Network Rail works. Delays are possible.",
                                                               "severity":  "low",
-                                                              "start":  "Thu 31 Dec",
-                                                              "end":  "Thu 31 Dec",
+                                                              "start":  "Mon 7 Dec",
+                                                              "end":  "Sun 21 Feb",
                                                               "source":  "TfL",
                                                               "url":  "https://tfl.gov.uk/traffic/status"
                                                           },
@@ -627,18 +663,6 @@
                                                               "detail":  "A41 Finchley Road (Northbound) at the junction of B509 Hilgrove Road - Lane restrictions on Finchley Road to facilitate HS2 gas main replacement works. Delays are possible.",
                                                               "severity":  "low",
                                                               "start":  "Fri 16 Oct",
-                                                              "end":  "Sun 21 Feb",
-                                                              "source":  "TfL",
-                                                              "url":  "https://tfl.gov.uk/traffic/status"
-                                                          },
-                                                          {
-                                                              "type":  "planned",
-                                                              "road":  "A41 Finchley Road",
-                                                              "location":  "A41 FINCHLEY ROAD (NW3 ,NW6 ,NW8 ) (Camden,Westminster)",
-                                                              "region":  "North London",
-                                                              "detail":  "A41 Finchley Road (Both directions) between B509 Adelaide Road, B509 Hilgrove Road and B525 Avenue Road - Lane restrictions in place due to Network Rail works. Delays are possible.",
-                                                              "severity":  "low",
-                                                              "start":  "Mon 7 Dec",
                                                               "end":  "Sun 21 Feb",
                                                               "source":  "TfL",
                                                               "url":  "https://tfl.gov.uk/traffic/status"
@@ -682,6 +706,18 @@
                                                                   "url":  "https://tfl.gov.uk/traffic/status"
                                                               },
                                                               {
+                                                                  "type":  "planned",
+                                                                  "road":  "A4020 The Broadway",
+                                                                  "location":  "A4020 THE BROADWAY (UB1 ) (Ealing)",
+                                                                  "region":  "North West London",
+                                                                  "detail":  "A4020 The Broadway (Both directions) at the junction of Beresford Road - Temporary traffic signals in place for Affinity Water works. Traffic is slow moving on both approaches to the works. Eastbound traffic is queuing back to Ossie Garvin Roundabout and westbound traffic is queuing beyond South ...",
+                                                                  "severity":  "medium",
+                                                                  "start":  "Thu 31 Dec",
+                                                                  "end":  "Thu 7 Jan",
+                                                                  "source":  "TfL",
+                                                                  "url":  "https://tfl.gov.uk/traffic/status"
+                                                              },
+                                                              {
                                                                   "type":  "closure",
                                                                   "road":  "A40 Westway",
                                                                   "location":  "A40 WESTWAY (W10 ,W12 ) (Hammersmith \u0026 Fulham,Kensington \u0026 Chelsea)",
@@ -706,6 +742,18 @@
                                                                   "url":  "https://tfl.gov.uk/traffic/status"
                                                               },
                                                               {
+                                                                  "type":  "closure",
+                                                                  "road":  "A40 Western Avenue",
+                                                                  "location":  "A40 WESTERN AVENUE (UB6 ) (Ealing)",
+                                                                  "region":  "North West London",
+                                                                  "detail":  "A40 Western Avenue (Westbound) at the junction of Oldfield Lane South - Lane one (of two), on the entry slip, is closed to facilitate Affinity Water works. Traffic is flowing well.",
+                                                                  "severity":  "low",
+                                                                  "start":  "Thu 31 Dec",
+                                                                  "end":  "Tue 5 Jan",
+                                                                  "source":  "TfL",
+                                                                  "url":  "https://tfl.gov.uk/traffic/status"
+                                                              },
+                                                              {
                                                                   "type":  "planned",
                                                                   "road":  "A3005 South Road",
                                                                   "location":  "A3005 SOUTH ROAD (UB1 ,UB2 ) (Ealing)",
@@ -720,5 +768,5 @@
                                                           ]
                                   }
                     },
-    "londonUpdatedAt":  "2026-12-31T07:35:59Z"
+    "londonUpdatedAt":  "2026-12-31T15:54:23Z"
 }
